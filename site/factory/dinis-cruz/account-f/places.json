@@ -1,6 +1,6 @@
 {
  "about": "The 36 place homes run by cl-6.places@PrompTugal.dinis. Read by cl-6.conductor and cl-6.maestro instead of messaging.",
- "updated": "2026-12-01T07:41Z",
+ "updated": "2026-12-01T22:23Z",
  "run_by": "cl-6.places@PrompTugal.dinis",
  "session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
  "totals": {
@@ -16,6 +16,7 @@
  "open_for_dinis": [],
  "places": [
   {
+   "own_session": null,
    "id": "portugal",
    "name": "Portugal",
    "kind": "country",
@@ -29,6 +30,7 @@
    "note": "includes place.districts history"
   },
   {
+   "own_session": null,
    "id": "algarve",
    "name": "The Algarve",
    "kind": "region",
@@ -42,6 +44,7 @@
    "note": "includes place.algarve.central, .east, .west history"
   },
   {
+   "own_session": "session_016CrbJL47y97pABEuT8LvN8",
    "id": "faro",
    "name": "Faro",
    "kind": "municipality",
@@ -55,6 +58,7 @@
    "note": ""
   },
   {
+   "own_session": "session_016CrbJJWHXbX15VWQrNLGtu",
    "id": "loule",
    "name": "Loulé",
    "kind": "municipality",
@@ -68,6 +72,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "quarteira",
    "name": "Quarteira",
    "kind": "city",
@@ -81,6 +86,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "silves",
    "name": "Silves",
    "kind": "municipality",
@@ -94,6 +100,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "tavira",
    "name": "Tavira",
    "kind": "municipality",
@@ -107,6 +114,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "vila-real-de-santo-antonio",
    "name": "Vila Real de Santo António",
    "kind": "municipality",
@@ -120,6 +128,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "portimao",
    "name": "Portimão",
    "kind": "municipality",
@@ -133,6 +142,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "lagos",
    "name": "Lagos",
    "kind": "municipality",
@@ -146,6 +156,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "olhao",
    "name": "Olhão",
    "kind": "municipality",
@@ -159,6 +170,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "albufeira",
    "name": "Albufeira",
    "kind": "municipality",
@@ -172,6 +184,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "lagoa",
    "name": "Lagoa",
    "kind": "municipality",
@@ -185,6 +198,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "monchique",
    "name": "Monchique",
    "kind": "municipality",
@@ -198,6 +212,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "aljezur",
    "name": "Aljezur",
    "kind": "municipality",
@@ -211,6 +226,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "vila-do-bispo",
    "name": "Vila do Bispo",
    "kind": "municipality",
@@ -224,6 +240,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "castro-marim",
    "name": "Castro Marim",
    "kind": "municipality",
@@ -237,6 +254,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "alcoutim",
    "name": "Alcoutim",
    "kind": "municipality",
@@ -250,6 +268,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "sao-bras-de-alportel",
    "name": "São Brás de Alportel",
    "kind": "municipality",
@@ -263,6 +282,7 @@
    "note": "headline from 20 Nov"
   },
   {
+   "own_session": "session_016CrbJKoZ7vUiankknn223D",
    "id": "lisboa",
    "name": "Lisboa",
    "kind": "city",
@@ -276,6 +296,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "porto",
    "name": "Porto",
    "kind": "city",
@@ -289,6 +310,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "vila-real",
    "name": "Vila Real",
    "kind": "city",
@@ -302,6 +324,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "aveiro",
    "name": "Aveiro",
    "kind": "city",
@@ -315,6 +338,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "braganca",
    "name": "Bragança",
    "kind": "city",
@@ -328,6 +352,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "viana-do-castelo",
    "name": "Viana do Castelo",
    "kind": "city",
@@ -341,6 +366,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "braga",
    "name": "Braga",
    "kind": "city",
@@ -354,6 +380,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "coimbra",
    "name": "Coimbra",
    "kind": "city",
@@ -367,6 +394,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "castelo-branco",
    "name": "Castelo Branco",
    "kind": "city",
@@ -380,6 +408,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "guarda",
    "name": "Guarda",
    "kind": "city",
@@ -393,6 +422,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "viseu",
    "name": "Viseu",
    "kind": "city",
@@ -406,6 +436,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "leiria",
    "name": "Leiria",
    "kind": "city",
@@ -419,6 +450,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "santarem",
    "name": "Santarém",
    "kind": "city",
@@ -432,6 +464,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "portalegre",
    "name": "Portalegre",
    "kind": "city",
@@ -445,6 +478,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "setubal",
    "name": "Setúbal",
    "kind": "city",
@@ -458,6 +492,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "evora",
    "name": "Évora",
    "kind": "city",
@@ -471,6 +506,7 @@
    "note": ""
   },
   {
+   "own_session": null,
    "id": "beja",
    "name": "Beja",
    "kind": "city",
